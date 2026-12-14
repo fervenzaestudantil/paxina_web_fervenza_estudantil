@@ -354,6 +354,10 @@ body {
     margin: 0;
 }
 
+.grid-noticias .contido-texto > p {
+    text-align: justify;
+}
+
 
 .data-publicacion {
     font-size: 0.9rem;

@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quen Somos - Sindicato S.I.T.</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCqNPwmTItfLpsOp-Kb7ouih6H_-Be3Gb0t-EJ7huJ53zYuTzoBOXSiN7&amp;s=10">
     <link rel="stylesheet" href="estilos_xerais.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -22,6 +23,22 @@
             font-size: 2.2rem; 
             margin-bottom: 10px; 
             text-align: center;
+        }
+        .hero-sobre-nos {
+            padding: 70px 20px;
+        }
+        .hero-sobre-nos p {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        .sobre-nos {
+            max-width: 1100px;
+        }
+        .sobre-introduccion .contido-texto {
+            padding: 0;
+        }
+        .sobre-introduccion .contido-texto p {
+            text-align: justify;
         }
         .subtitulo-seccion {
             text-align: center;
@@ -58,6 +75,23 @@
             margin-bottom: 0;
             color: var(--color-texto);
         }
+        .seccion-valores > h2 {
+            margin-bottom: 20px;
+        }
+        .sobre-cta {
+            margin-top: 35px;
+            padding: 28px;
+            border-radius: 8px;
+            background-color: var(--color-fondo-tarjeta);
+            text-align: center;
+        }
+        .sobre-cta h2 {
+            font-size: 1.7rem;
+        }
+        .sobre-cta p {
+            max-width: 700px;
+            margin: 0 auto 18px;
+        }
 
         /* Galería adaptada a tus contenedores de imagen */
         .galeria-articulo { 
@@ -74,9 +108,19 @@
             box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
         }
 
-        /* Sobreescribir ancho del contenedor principal solo para esta página si deseas más amplitud */
-        .contenedor-principal {
-            max-width: 1000px;
+        @media (max-width: 600px) {
+            .hero-sobre-nos {
+                padding: 55px 20px;
+            }
+            .articulo-completo {
+                padding: 24px;
+            }
+            .galeria-articulo img {
+                height: 190px;
+            }
+            .sobre-cta {
+                padding: 22px;
+            }
         }
     </style>
 </head>
@@ -85,44 +129,59 @@
     <!-- Hueco para el menú común -->
     <div id="contenedor-menu"></div>
 
+    <section class="hero hero-sobre-nos">
+        <div class="hero-contenido">
+            <h2>Sobre nós</h2>
+            <p>Un sindicato estudantil galego, combativo e organizado para defender os dereitos do estudantado.</p>
+        </div>
+    </section>
+
     <!-- CONTENEDOR DE LA PÁGINA "QUEN SOMOS" -->
-    <main class="contenedor-principal">
+    <main class="contenedor-principal sobre-nos">
         <article class="articulo-completo">
-            <h2>Titulo (podese cambiar a páxina para adaptala ao que se escriba) </h2>
-            <p class="subtitulo-seccion">Proposta de esquema para esta seccion  .</p>
+            <section class="sobre-introduccion">
+                <h2>Quen somos</h2>
+                <p class="subtitulo-seccion">Organizámonos desde a horizontalidade, a unión e as asembleas.</p>
+                <div class="contido-texto">
+                    <p>Fervenza é un sindicato estudantil galego e combativo que busca revertir a historia do sindicalismo galego situándose na vangarda revolucionaria do movemento estudantil.</p>
+                    <p>Ante unha situación de desmotivación na loita polos nosos dereitos e de falta de mobilización por parte da mocidade estudantil, entendemos a cooperación e a unión como a principal fonte de forza colectiva. O xermolo da nosa loita comeza na horizontalidade e nas asembleas, onde todas poidamos sentirnos escoitadas e participar nas decisións.</p>
+                </div>
+            </section>
             <!-- Galería de fotos institucionales -->
             <div class="galeria-articulo">
                 <img src="https://img.lavdg.com/sc/14yEtbOGiuNe6gMXzWmv6vZ1rLU=/480x/2025/03/11/00121741722001772688577/Foto/s_20250311_203758000.jpg" alt="Asemblea ou equipo do Sindicato S.I.T." onerror="this.src='https://via.placeholder.com/400x250?text=S.I.T.+Asemblea'">
                 <img src="https://pbs.twimg.com/media/G8Ev4ymWoAU0E0t.jpg:large" alt="Acción sindical" onerror="this.src='https://via.placeholder.com/400x250?text=Compromiso+Sindical'">
             </div>
-            <div class="contido-texto">
-                <p>Fervenza é un sindicato estudantil galego e combativo que busca revertir a historia do sindicalismo galego situándose na vangarda revolucionaria do movemento estudantil. </p>
-                <p>Ante unha situación de desmotivación na loita polos nosos dereitos, de falta de mobilización por parte da mocidade estudantil, dende Fervenza entendemos a cooperatividade e a unión como a principal fonte de forza colectiva. O xermolo da nosa loita comeza na horizontalidade, na  unión e nas asembleas, nun debate onde todas nos poidamos sentir escoitadas  e teñamos poder de decisión. O noso carácter combativo lévanos tamén á actuación aguerrida, a única forma de acadar os nosos obxectivos con éxito.</p>
-            </div>
             <!-- Bloques de valores o principios clave -->
-            <div class="grid-valores">
-                <div class="tarjeta-valor">
-                    <h3><i class="fa-solid fa-scale-balanced"></i> Independencia</h3>
-                    <p>Por poñer algo .</p>
+            <section class="seccion-valores">
+                <h2>Os nosos principios</h2>
+                <div class="grid-valores">
+                    <div class="tarjeta-valor">
+                        <h3><i class="fa-solid fa-scale-balanced"></i> Asemblearismo</h3>
+                        <p>defendemos unha firme horizontalidade estrutural que garantice a total democratización das decisións, tomadas indispensablemente en asemblea.</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <h3><i class="fa-solid fa-users"></i> Unidade</h3>
+                        <p>pretendemos a construción dun movemento estudantil masivo e unitario, evitando as fragmentacións que poidan crear as autorreferencialidades e corporativismos organizativos.</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <h3><i class="fa-solid fa-shield-halved"></i> Combatividade</h3>
+                        <p>ebemos debuxar unha liña estratéxica que transgreda os lindes burocráticos e institucionais, propoñendo a loita combativa como única forma de reivindicación.</p>
+                    </div>
                 </div>
-                <div class="tarjeta-valor">
-                    <h3><i class="fa-solid fa-users"></i> Unidade</h3>
-                    <p>Loita unitaria e todo o roio este que dicimos sempre nas presentacións.</p>
-                </div>
-                <div class="tarjeta-valor">
-                    <h3><i class="fa-solid fa-shield-halved"></i> Combatividade</h3>
-                    <p>Somos un sindicato combativo como demostramos en numerosas ocasións tararitarara.</p>
-                </div>
-            </div>
+            </section>
 
-            <div class="contido-texto">
-                <p>Breve frase que anime a militar con nós e a organizarse.</p>
+            <div class="sobre-cta">
+                <h2>Organízate e loita</h2>
+                <p>Queres participar e defender os dereitos do estudantado? Ponte en contacto connosco.</p>
+                <a href="contacto.html" class="btn-principal">Contacta con nós</a>
             </div>
-
-            
         </article>
+        <div id="barra-lateral"></div>
     </main>
 
-    <script src="../scripts/xeral.js"></script>
+    <div id="contenedor-footer"></div>
+
+    <script src="scripts/xeral.js"></script>
 </body>
 </html>
